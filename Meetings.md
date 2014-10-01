@@ -1,0 +1,15 @@
+## 1. meeting
+30.9.2014 14:00 - FIT Library(yeah, everyone came late, except Misa :D )
+
+### Basic work divided:
+ - Misa is working on scanner, already got some basic implemantion, thumbs up
+ - Adam and Peto will be working on scanner
+ - Me (David) will be working on interpret
+ - Tomas will be working on algorithms
+
+### Others:
+
+ - Basic test and error interface was implemented
+ - Until next meeting should be string and vectors implemented(Tomas + Adam + maybe me)
+ - At next meeting we should discuss token implementation(propably Misa already got some ideas) and LL         grammar(I'll propably help with it)
+ - We should make more use of GitHub, first of all issues, it's better than FB
