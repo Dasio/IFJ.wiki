@@ -1,3 +1,12 @@
+## 2. meeting
+14.10.2014 18:15 - Adam's room
+
+### Discussed::
+ - LL Grammar
+ - Refactorizing scanner
+ - Symbols
+ - Peter should finally do SOMETHING :)
+
 ## 1. meeting
 30.9.2014 14:00 - FIT Library(yeah, everyone came late, except Misa :D )
 
