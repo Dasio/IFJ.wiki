@@ -1,7 +1,6 @@
 ### Grammar
 ```lang-none
-PROGRAM → VAR_DECLR FUNC MAIN
-MAIN → begin STMT_LIST end .
+PROGRAM → VAR_DECLR FUNC COMPOUND_STMT .
 
 VAR_DECLR → var VAR_DEF
 VAR_DECLR → ε
@@ -36,8 +35,7 @@ IF_N → ε
 ```
 ### [Grammar Tool](http://mdaines.github.io/grammophone/)
 ```lang-none
-PROGRAM -> VAR_DECLR FUNC MAIN .
-MAIN -> begin STMT_LIST end .
+PROGRAM -> VAR_DECLR FUNC COMPOUND_STMT .
 VAR_DECLR -> var VAR_DEF .
 VAR_DECLR ->  .
 VAR_DEF -> id : type ; VAR_DEFN .
