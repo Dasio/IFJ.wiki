@@ -1,34 +1,33 @@
 ### Grammar
 ```lang-none
 S → VAR_DECLR FUNC MAIN
-MAIN → begin OPT_STMTS end.
+MAIN → begin STMT_LIST end .
 
 VAR_DECLR → var VAR_DEF
 VAR_DECLR → ε
-VAR_DEF → id:type; VAR_DEF
+VAR_DEF → id : type ; VAR_DEF
 VAR_DEF → ε
 
-FUNC → function id PARAM_LIST:type;FORWARD FUNC
+FUNC → function id PARAM_LIST : type ; FORWARD FUNC
 FUNC → ε
-FORWARD → forward;
+FORWARD → forward ;
 FORWARD → VAR_DECLR FUNC_STMT
 
-PARAM_LIST → (PARAMS)
-PARAMS → id:type PARAMS_N
+PARAM_LIST → ( PARAMS )
+PARAMS → id : type PARAMS_N
 PARAMS → ε
-PARAMS_N → ;id:type PARAMS_N
+PARAMS_N → ; id : type PARAMS_N
 PARAMS_N → ε
 
-FUNC_STMT → begin OPT_STMTS end;
-COMPOUND_STMT → begin OPT_STMTS end
-OPT_STMTS → STMT_LIST
-OPT_STMTS → ε
-STMT_LIST → STMT
-STMT_LIST → STMT_LIST; STMT
+FUNC_STMT → begin STMT STMT_LIST end ;
+COMPOUND_STMT → begin STMT STMT_LIST end
+STMT_LIST → ε
+STMT_LIST → ; STMT STMT_LIST
 
 STMT → id := EXPR
 STMT → if EXPR then COMPOUND_STMT IF_N
 STMT → while EXPR do COMPOUND_STMT
+STMT → ε
 
 IF_N → elseif EXPR then COMPOUND_STMT IF_N
 IF_N → else COMPOUND STMT
