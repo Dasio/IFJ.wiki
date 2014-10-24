@@ -1,4 +1,4 @@
-## 2. meeting (teambuilding)
+## 3. meeting (teambuilding)
 24.10.2014 18:00 - Utopia Teahouse
 
 ### Discussed:
