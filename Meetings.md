@@ -1,3 +1,11 @@
+## 2. meeting (teambuilding)
+24.10.2014 18:00 - Utopia Teahouse
+
+### Discussed:
+ - 3 address code
+ - Structure of interpret (symbol tables, etc.)
+ - Expression evaluating
+
 ## 2. meeting
 14.10.2014 18:15 - Adam's room
 
