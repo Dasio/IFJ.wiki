@@ -63,4 +63,19 @@ IF_N -> else COMPOUND STMT .
 IF_N ->  .
 ```
 
+### Expressions
+```
+EXPR → ( EXPR )
+EXPR → EXPR + EXPR
+EXPR → EXPR - EXPR
+EXPR → EXPR * EXPR
+EXPR → EXPR / EXPR
+EXPR → EXPR < EXPR
+EXPR → EXPR > EXPR
+EXPR → EXPR <= EXPR
+EXPR → EXPR >= EXPR
+EXPR → EXPR = EXPR
+EXPR → EXPR <> EXPR
+EXPR → var
+```
 
