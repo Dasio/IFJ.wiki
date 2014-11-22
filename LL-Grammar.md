@@ -8,7 +8,7 @@ VAR_DEF → id : type ; VAR_DEFN
 VAR_DEFN → id : type ; VAR_DEFN
 VAR_DEFN → ε
 
-FUNC → function id PARAM_LIST : type ; FORWARD FUNC
+FUNC → function id PARAM_DEF_LIST : type ; FORWARD FUNC
 FUNC → ε
 FORWARD → forward ;
 FORWARD → VAR_DECLR COMPOUND_SEMICOLON_STMT
@@ -46,7 +46,7 @@ VAR_DECLR ->  .
 VAR_DEF -> id : type ; VAR_DEFN .
 VAR_DEFN -> id : type ; VAR_DEFN .
 VAR_DEFN ->  .
-FUNC -> function id PARAM_LIST : type ; FORWARD FUNC .
+FUNC -> function id PARAM_DEF_LIST : type ; FORWARD FUNC .
 FUNC ->  .
 FORWARD -> forward ; .
 FORWARD -> VAR_DECLR COMPOUND_SEMICOLON_STMT .
@@ -89,7 +89,7 @@ EXPR → EXPR = EXPR
 EXPR → EXPR <> EXPR
 EXPR → var
 ```
-### Procedence table
+### Precedence table
 
 |    | + | - | * | / | < | > | <= | >= | = | <> | ( | ) | var | fun | $ |
 |:--:|:-:|:-:|:-:|:-:|:-:|:-:|:--:|:--:|:-:|:--:|:-:|:-:|:---:|:---:|:-:|
