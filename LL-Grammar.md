@@ -35,7 +35,7 @@ STMT → if EXPR then COMPOUND_STMT IF_N
 STMT → while EXPR do COMPOUND_STMT
 STMT → COMPOUND_STMT
 
-IF_N → else COMPOUND STMT
+IF_N → else COMPOUND_STMT
 IF_N → ε
 ```
 ### [Grammar Tool](http://mdaines.github.io/grammophone/)
