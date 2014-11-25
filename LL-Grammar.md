@@ -19,6 +19,11 @@ PARAMS_DEF → ε
 PARAMS_DEF_N → ; id : type PARAMS_DEF_N
 PARAMS_DEF_N → ε
 
+TERM_LIST → ( TERMS )
+TERMS → term TERMS_N
+TERMS_N → , term TERMS_N
+TERMS_N → ε
+
 COMPOUND_STMT → begin STMT_E end
 COMPOUND_SEMICOLON_STMT → COMPOUND_STMT ;
 STMT_LIST → ε
@@ -29,6 +34,8 @@ STMT → id := EXPR
 STMT → if EXPR then COMPOUND_STMT IF_N
 STMT → while EXPR do COMPOUND_STMT
 STMT → COMPOUND_STMT
+STMT → readln ( id )
+STMT → write TERM_LIST
 
 IF_N → else COMPOUND_STMT
 IF_N → ε
@@ -50,6 +57,10 @@ PARAMS_DEF -> id : type PARAMS_DEF_N .
 PARAMS_DEF ->  .
 PARAMS_DEF_N -> ; id : type PARAMS_DEF_N .
 PARAMS_DEF_N ->  .
+TERM_LIST -> ( TERMS ) .
+TERMS -> term TERMS_N .
+TERMS_N -> , term TERMS_N .
+TERMS_N-> .
 COMPOUND_STMT -> begin STMT_E end .
 COMPOUND_SEMICOLON_STMT -> COMPOUND_STMT ; .
 STMT_LIST ->  .
@@ -60,6 +71,9 @@ STMT -> id := EXPR .
 STMT -> if EXPR then COMPOUND_STMT IF_N .
 STMT -> while EXPR do COMPOUND_STMT .
 STMT -> COMPOUND_STMT .
+STMT -> readln ( id ) .
+STMT -> write TERM_LIST .
+
 IF_N -> else COMPOUND_STMT .
 IF_N ->  .
 ```
