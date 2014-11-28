@@ -17,4 +17,10 @@ PreCondition: One variable pushed as space for return value
 - BP := [BP];
 - PopMore(frame_size) (frame_size = args_count + loc_count + 2)
 
-## ADD
+## ADD dst, src1, src2
+dst je index (lok alebo globalny), ulozenie cez AtSet
+Ak je na vrchole zasobniku, tak dst ...
+SP := SP + 1;
+
+## SP_INCREMENT count
+## SP_DECREMENT count
