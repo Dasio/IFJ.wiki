@@ -1,10 +1,10 @@
 ## PUSH src
-SP := SP + 1;
-SP := src;
+- SP := SP + 1;
+- SP := src;
 
 ## POP dst
-Pop value from top of the stack and stores to dst (index is relative or absolute).
-Set flag initialized to 1 in dst.
+- Pop value from top of the stack and stores to dst (index is relative or absolute).
+- Set flag initialized to 1 in dst.
 
 ## CALL TapeIndex, locals_count
 - TapeIndex: -1 = length(s : string) : integer
