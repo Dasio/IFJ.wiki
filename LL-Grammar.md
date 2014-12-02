@@ -33,6 +33,7 @@ STMT_E → ε
 STMT → id := EXPR
 STMT → if EXPR then COMPOUND_STMT IF_N
 STMT → while EXPR do COMPOUND_STMT
+STMT → repeat STMT STMT_LIST until EXPR 
 STMT → COMPOUND_STMT
 STMT → readln ( id )
 STMT → write TERM_LIST
@@ -70,6 +71,7 @@ STMT_E -> STMT STMT_LIST.
 STMT -> id := EXPR .
 STMT -> if EXPR then COMPOUND_STMT IF_N .
 STMT -> while EXPR do COMPOUND_STMT .
+STMT -> repeat STMT STMT_LIST until EXPR .
 STMT -> COMPOUND_STMT .
 STMT -> readln ( id ) .
 STMT -> write TERM_LIST .
@@ -98,7 +100,7 @@ PARAMS → ε
 PARAMS_N → , EXPR PARAMS_N
 PARAMS_N → ε 
 ```
-### Precedence table
+### Precedence table OUTDATED
 
 |    | + | - | * | / | < | > | <= | >= | = | <> | ( | ) | f | , | $ | var |
 |:--:|:-:|:-:|:-:|:-:|:-:|:-:|:--:|:--:|:-:|:--:|:-:|:-:|:-:|:-:|:-:|:---:|
