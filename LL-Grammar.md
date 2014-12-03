@@ -83,8 +83,9 @@ IF_N ->  .
 ### Expressions
 ```
 EXPR → var // 1 token
-EXPR → - EXPR // 2 tokens
-EXPR → not EXPR // 2 tokens
+
+EXPR → - EXPR // 2+++ tokens
+EXPR → not EXPR // 2+++ tokens
 
 /* 3 tokens */
 EXPR → ( EXPR )
