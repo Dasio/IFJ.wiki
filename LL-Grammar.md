@@ -98,7 +98,8 @@ EXPR → EXPR = EXPR
 EXPR → EXPR <> EXPR
 EXPR → var
 EXPR → func ( arg )
-EXPR → func ( arg )
+EXPR → func ( arg , arg )
+EXPR → func ( arg , arg , arg )
 
 ```
 ### Precedence table OUTDATED
