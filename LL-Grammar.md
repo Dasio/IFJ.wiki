@@ -82,6 +82,11 @@ IF_N ->  .
 
 ### Expressions
 ```
+EXPR → var // 1 token
+EXPR → - EXPR // 2 tokens
+EXPR → not EXPR // 2 tokens
+
+/* 3 tokens */
 EXPR → ( EXPR )
 EXPR → EXPR * EXPR
 EXPR → EXPR / EXPR
@@ -96,10 +101,10 @@ EXPR → EXPR <= EXPR
 EXPR → EXPR >= EXPR
 EXPR → EXPR = EXPR
 EXPR → EXPR <> EXPR
-EXPR → var
-EXPR → func ( arg )
-EXPR → func ( arg , arg )
-EXPR → func ( arg , arg , arg )
+
+EXPR → func ( arg ) // 4 tokens
+EXPR → func ( arg , arg ) // 6 tokens
+EXPR → func ( arg , arg , arg ) // 8 tokens
 
 ```
 ### Precedence table OUTDATED
