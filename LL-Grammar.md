@@ -83,10 +83,13 @@ IF_N ->  .
 ### Expressions
 ```
 EXPR → ( EXPR )
-EXPR → EXPR + EXPR
-EXPR → EXPR - EXPR
 EXPR → EXPR * EXPR
 EXPR → EXPR / EXPR
+EXPR → EXPR and EXPR
+EXPR → EXPR + EXPR
+EXPR → EXPR - EXPR
+EXPR → EXPR or EXPR
+EXPR → EXPR xor EXPR
 EXPR → EXPR < EXPR
 EXPR → EXPR > EXPR
 EXPR → EXPR <= EXPR
@@ -94,11 +97,9 @@ EXPR → EXPR >= EXPR
 EXPR → EXPR = EXPR
 EXPR → EXPR <> EXPR
 EXPR → var
-EXPR → id ( PARAMS )
-PARAMS → EXPR PARAMS_N
-PARAMS → ε
-PARAMS_N → , EXPR PARAMS_N
-PARAMS_N → ε 
+EXPR → func ( arg )
+EXPR → func ( arg )
+
 ```
 ### Precedence table OUTDATED
 
