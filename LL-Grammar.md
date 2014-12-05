@@ -103,6 +103,7 @@ EXPR → EXPR >= EXPR
 EXPR → EXPR = EXPR
 EXPR → EXPR <> EXPR
 
+EXPR → func ( ) // 3 tokens
 EXPR → func ( arg ) // 4 tokens
 EXPR → func ( arg , arg ) // 6 tokens
 EXPR → func ( arg , arg , arg ) // 8 tokens
