@@ -16,7 +16,7 @@
 - StackAppendInstructionPointer
 - StackPointer += locals_count (cyklom sa appendne locals_count neinicializovane premenne)
 
-## RETURN frame_size
+## RETURN arg_count
 - SP := BP;
 - BP := [BP];
 - IP := [BP + 1];
