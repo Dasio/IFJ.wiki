@@ -20,7 +20,6 @@
 - IP := [BP + 1];
 - BP := [BP];
 - StackDataPopMore(frame_size) (frame_size = args_count + loc_count + 2)
-- Check [SP] if return value of function was initialized. (Error 7 if it wasn't)
 
 
 ## OP dst, src1, src2
