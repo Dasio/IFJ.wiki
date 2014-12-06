@@ -17,9 +17,10 @@
 - StackPointer += locals_count (cyklom sa appendne locals_count neinicializovane premenne)
 
 ## RETURN frame_size
-- IP := [BP + 1];
+- SP := BP;
 - BP := [BP];
-- StackDataPopMore(frame_size) (frame_size = args_count + loc_count + 2)
+- IP := [BP + 1];
+- SP -= i->dst.int_ // int_ == arg_count
 
 
 ## OP dst, src1, src2
