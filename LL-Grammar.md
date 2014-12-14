@@ -103,10 +103,12 @@ EXPR → EXPR >= EXPR
 EXPR → EXPR = EXPR
 EXPR → EXPR <> EXPR
 
-EXPR → func ( ) // 3 tokens
-EXPR → func ( arg ) // 4 tokens
-EXPR → func ( arg , arg ) // 6 tokens
-EXPR → func ( arg , arg , arg ) // 8 tokens
+/* 3,4,6,8... tokens*/
+EXPR → func ( )
+EXPR → func ( arg ARGNEXT )
+ARGNEXT → , arg ARGNEXT
+ARGNEXT → ε
+
 
 ```
 ### Precedence table OUTDATED
