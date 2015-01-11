@@ -1,3 +1,12 @@
+### Speed
+vedoucí - body - varianta (čas [s])
+----------------------------------
+1. xsmejk19 - 3,0 - hash (20,66)
+1. xstane33 - 2,5 - bvs (35,65)
+1. xvidom00 - 2,0 - hash (49,61)
+1. **xmikus15 - 1,5 - hash (52,92)**
+1. xricht21 - 1,0 - hash (120,68)
+1. xhrdin10 - 0,5 - hash (121,19)
 ```lang-none
 "Maximální zisk za implementační část projektu je letos 25,16 bodů (před oříznutím na 25 bodů)."
 Vaše hodnocení části 1): 25,16 bodů
